@@ -5,7 +5,10 @@
   "scripts": {
     "start": "tsx ./src/main.ts",
     "clean": "del-cli dist",
-    "build": "tsc"
+    "format": "biome format --write .",
+    "lint": "tsc && biome lint .",
+    "check": "tsc && biome check .",
+    "check:fix": "tsc && biome check --fix ."
   },
   "keywords": [],
   "author": "",
