@@ -1,4 +1,4 @@
-import {calculateTotal,processUser} from './utils.ts';
+import {processUser,calculateTotal} from './utils.ts';
 import type { User } from './types.ts';
 import {fetchData} from "./api.ts"
 
