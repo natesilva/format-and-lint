@@ -7,8 +7,8 @@
     "clean": "del-cli dist",
     "format": "biome format --write .",
     "lint": "tsc && biome lint .",
-    "check": "tsc && biome check .",
-    "check:fix": "tsc && biome check --fix ."
+    "check": "biome check .",
+    "check:fix": "biome check --fix ."
   },
   "keywords": [],
   "author": "",
