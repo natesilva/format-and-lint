@@ -102,7 +102,7 @@ Speed === better DX.
 ```bash
 # Out with the old
 pnpm uninstall eslint @eslint/js typescript-eslint prettier eslint-config-prettier
-# Remove or backup: eslint.config.mjs, .prettierrc, .editorconfig
+# Don’t remove or backup your config files yet
 
 # In with the new
 pnpm add -D @biomejs/biome
