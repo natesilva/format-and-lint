@@ -1,0 +1,22 @@
+{
+  "editor.codeActionsOnSave": {
+    "source.fixAll.eslint": "explicit"
+  },
+  "editor.formatOnSave": true,
+
+  "biome.enabled": false,
+  "prettier.enable": true,
+  "eslint.enable": true,
+
+  "[typescript]": {
+    "editor.defaultFormatter": "esbenp.prettier-vscode"
+  },
+  "[typescriptreact]": {
+    "editor.defaultFormatter": "esbenp.prettier-vscode"
+  },
+
+  // Not relevant to demo, but simplifies VS Code:
+  "files.exclude": {
+    "**/node_modules": true
+  }
+}
