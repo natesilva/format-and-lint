@@ -13,13 +13,25 @@ Replace ESLint + Prettier with something **25x faster**
 
 ---
 
+## Why Format & Lint?
+
+**Consistency** - Code looks the same, regardless of who wrote it
+
+**Quality** - Catch bugs before they reach production
+
+**Collaboration** - No more style debates in code review
+
+**DX** - Write messy code, auto-format makes it pretty
+
+---
+
 ## The Problem
 
 You're using **two separate tools** for code quality:
 
 - 📝 ESLint for linting
 - 🎨 Prettier for formatting
-- 😩 Two configs, two dependency trees, slow CI
+- 🐫 Two configs, two dependency trees, slower CI
 
 **There's a better way.**
 
@@ -29,9 +41,9 @@ You're using **two separate tools** for code quality:
 
 **One tool.** Lint + format in a single command.
 
-**Zero config.** Sensible defaults out of the box.
+**Minimal config.** Sensible defaults out of the box.
 
-**Blazing fast.** Written in Rust, runs in milliseconds.
+**Very fast.** Written in Rust, runs in milliseconds.
 
 ---
 
@@ -43,22 +55,18 @@ You're using **two separate tools** for code quality:
 | Prettier | 🟡 25x slower |
 | ESLint | 🔴 15x slower |
 
-Your CI will thank you.
-
 ---
 
-## Getting Started
+## Why Speed Matters
 
-```bash
-# Out with the old
-pnpm uninstall eslint @eslint/js typescript-eslint prettier eslint-config-prettier
-# Remove or backup: eslint.config.mjs, .prettierrc, .editorconfig
-# Note: Confused? Looking for .eslintrc? ESLint changed their config files to a new non-backward-compatible format.
+"A few seconds in CI is fine..."
 
-# In with the new
-pnpm add -D @biomejs/biome
-pnpm exec biome init
-```
+**But it's running constantly in your editor:**
+- Squigglies appear/disappear instantly
+- Format-on-save is imperceptible
+- No lag, no waiting
+
+Speed === better DX.
 
 ---
 
@@ -82,6 +90,21 @@ pnpm exec biome init
 
 - `@biomejs/biome`
 - `biome.json`
+
+---
+
+## Getting Started
+
+```bash
+# Out with the old
+pnpm uninstall eslint @eslint/js typescript-eslint prettier eslint-config-prettier
+# Remove or backup: eslint.config.mjs, .prettierrc, .editorconfig
+# Note: Confused? Looking for .eslintrc? ESLint changed their config files to a new non-backward-compatible format.
+
+# In with the new
+pnpm add -D @biomejs/biome
+pnpm exec biome init
+```
 
 ---
 
