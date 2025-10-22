@@ -5,7 +5,9 @@
   "scripts": {
     "start": "tsx ./src/main.ts",
     "clean": "del-cli dist",
-    "build": "tsc"
+    "format": "prettier --write \"src/**/*.ts\"",
+    "lint": "tsc && eslint ",
+    "lint:fix": "eslint --fix "
   },
   "keywords": [],
   "author": "",
