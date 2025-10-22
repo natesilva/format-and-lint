@@ -151,7 +151,7 @@ Add to `package.json`:
 Install the **Biome** extension:
 - Real-time feedback as you type
 - Auto-fix on save
-- Works with VS Code, IntelliJ, and more
+- Works with VS Code, IntelliJ, Zed
 
 ---
 
