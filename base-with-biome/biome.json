@@ -5,29 +5,20 @@
     "clientKind": "git",
     "useIgnoreFile": true
   },
-  "files": {
-    "ignoreUnknown": false
-  },
   "formatter": {
     "indentStyle": "space",
     "lineWidth": 90
   },
   "linter": {
     "rules": {
-      "recommended": true
+      "recommended": true,
+      "suspicious": "warn",
+      "style": "warn"
     }
   },
   "javascript": {
     "formatter": {
-      "quoteStyle": "single",
-      "lineWidth": 90
-    }
-  },
-  "assist": {
-    "actions": {
-      "source": {
-        "organizeImports": "on"
-      }
+      "quoteStyle": "single"
     }
   }
 }
