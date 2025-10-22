@@ -111,6 +111,19 @@ pnpm exec biome init
 
 ---
 
+## Migration Made Easy
+
+Biome can migrate your existing configs:
+
+```bash
+pnpm exec biome migrate prettier --write
+pnpm exec biome migrate eslint --write
+```
+
+(But do you want to do this?)
+
+---
+
 ## Using Biome
 
 ```bash
@@ -130,19 +143,6 @@ Add to `package.json`:
   }
 }
 ```
-
----
-
-## Migration Made Easy
-
-Biome can migrate your existing configs:
-
-```bash
-pnpm exec biome migrate prettier --write
-pnpm exec biome migrate eslint --write
-```
-
-Review the generated `biome.json` and you're good to go.
 
 ---
 
