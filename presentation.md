@@ -55,6 +55,8 @@ You're using **two separate tools** for code quality:
 | Prettier | 🟡 25x slower |
 | ESLint | 🔴 15x slower |
 
+**Source**: <https://github.com/biomejs/biome/blob/main/benchmark/README.md>
+
 ---
 
 ## Why Speed Matters
