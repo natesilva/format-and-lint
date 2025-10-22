@@ -76,13 +76,15 @@ Speed === better DX.
 
 ### 🏚️ Old
 
-- `eslint`
-- `@eslint/js`
-- `typescript-eslint`
-- `prettier`
-- `eslint-config-prettier`
-- `eslint.config.mjs`
-- `.prettierrc`
+- NPM packages
+  - `eslint`
+  - `@eslint/js`
+  - `typescript-eslint`
+  - `prettier`
+  - `eslint-config-prettier`
+- Config files
+  - `eslint.config.mjs`
+  - `.prettierrc`
 
 ---
 
@@ -90,8 +92,8 @@ Speed === better DX.
 
 ### ✨ New
 
-- `@biomejs/biome`
-- `biome.json`
+- NPM package: `@biomejs/biome`
+- Config file: `biome.json`
 
 ---
 
